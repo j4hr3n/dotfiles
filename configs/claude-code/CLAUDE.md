@@ -4,6 +4,11 @@
 - Never add `Co-Authored-By` or any Claude/Anthropic attribution to commit messages
 - Never mention Claude in PR descriptions, titles, or issue comments
 
+## Pull requests
+
+- Title: `<ticket-id>: <title>` when a ticket exists (e.g. `CAT-1234: Fix login redirect`), otherwise just `<title>`.
+- Description: a brief summary of the change only, unless asked otherwise. Never mention validation, PR checks, CI, tests or test plans.
+
 ## Memory & Persistence
 
 - Do **not** write architecture, structure, or file-path memories — these go stale fast. Read the code instead.

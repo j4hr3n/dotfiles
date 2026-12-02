@@ -153,19 +153,14 @@ Use `TaskCreate` for each issue in this wave. Each task description must embed:
   ```bash
   # Run tests, typecheck, lint as appropriate for the project
   ```
-- PR creation instructions (platform-specific):
+- PR creation instructions (platform-specific). Title: `<ticket-id>: <title>` if a ticket exists, else `<title>`. Body: brief summary only, never mention validation/checks/CI/tests:
   - GitHub:
     ```bash
     git push -u origin <branch-name>
     gh pr create --repo <owner/repo> --title "<title>" --body "$(cat <<'EOF'
-    ## Summary
-    - <changes>
+    <brief summary of the change>
 
     Refs <owner/repo>#<N>
-
-    ## Test plan
-    - [ ] Tests pass
-    - [ ] <verification steps>
     EOF
     )"
     ```

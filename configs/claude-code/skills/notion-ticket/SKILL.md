@@ -26,7 +26,7 @@ Work one Notion ticket end to end. The workflow has hard gates where the user de
 
 ## Phase 3: Draft PR and monitor
 
-1. Push the branch and open a **draft** PR: `gh pr create --draft`. Reference the ticket in the description. No Claude mentions in title or body.
+1. Push the branch and open a **draft** PR: `gh pr create --draft`. Title: `<ticket-id>: <title>` (e.g. `CAT-1234: Fix login redirect`). Body: brief summary only, never mention validation, checks or CI. No Claude mentions in title or body.
 2. Start a background monitor for PR checks, e.g. `gh pr checks <number> --watch` with `run_in_background`, and report the outcome (fix failures, re-monitor after pushing fixes).
 
 ## Phase 4: Ready for review and announce

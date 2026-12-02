@@ -170,7 +170,7 @@ For each affected repo:
    ```bash
    git push -u origin <branch>
    gh pr create --repo Techfolk-AS/<repo> \
-     --title "fix: bump <pkg> to <fixed_in> (Grype)" \
+     --title "Bump <pkg> to <fixed_in>" \
      --body "$(cat <<'EOF'
    ## Summary
    Bumps `<pkg>` from `<installed>` to `<fixed_in>` to resolve high-severity vulnerabilities flagged by the daily Grype org scan.
@@ -181,11 +181,6 @@ For each affected repo:
    | <GHSA-1> | <installed> | <fixed_in> |
 
    Source: https://github.com/Techfolk-AS/.github/actions/runs/<run_id>
-
-   ## Test plan
-   - [x] Local build / lock regeneration passes
-   - [ ] Repo CI passes
-   - [ ] Next Grype scan is green
    EOF
    )"
    ```

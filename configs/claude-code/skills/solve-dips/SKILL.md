@@ -224,15 +224,11 @@ For each solved issue:
 
    PR body format:
    ```markdown
-   ## Summary
-   - <bullet points>
+   <brief summary of the change>
 
    Refs <owner>/<repo>#<number>
-
-   ## Test plan
-   - [ ] Tests pass locally
-   - [ ] <specific verification steps>
    ```
+   Never mention validation, checks, CI or test plans in the PR body.
 
 3. **Update project board status to "In Review" — always, when the issue has a board.**
 
