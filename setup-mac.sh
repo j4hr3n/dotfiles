@@ -243,7 +243,9 @@ fi
 # Claude Code config
 print_info "Setting up Claude Code config..."
 mkdir -p "$HOME/.claude"
-create_symlink "~/.claude/CLAUDE.md" "configs/claude-code/CLAUDE.md"
+create_symlink "~/.claude/CLAUDE.md" "configs/agents/AGENTS.md"
+create_symlink "~/.codex/AGENTS.md" "configs/agents/AGENTS.md"
+create_symlink "~/.config/opencode/AGENTS.md" "configs/agents/AGENTS.md"
 create_symlink "~/.claude/settings.json" "configs/claude-code/settings.json"
 create_symlink "~/.claude/skills" "configs/claude-code/skills"
 create_symlink "~/.claude/statusline-command.sh" "configs/claude-code/statusline-command.sh"

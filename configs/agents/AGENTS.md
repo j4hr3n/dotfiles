@@ -1,8 +1,8 @@
 # Global Instructions
 
 ## Commits & PRs
-- Never add `Co-Authored-By` or any Claude/Anthropic attribution to commit messages
-- Never mention Claude in PR descriptions, titles, or issue comments
+- Never add `Co-Authored-By` or any AI/Claude/Codex/Anthropic attribution to commit messages
+- Never mention Claude, Codex or other AI tools in PR descriptions, titles, or issue comments
 
 ## Pull requests
 
@@ -17,8 +17,8 @@
 
 ## Permissions
 
-- During feature implementation, work autonomously — don't ask for approval on file edits, writes, or tool calls. This includes writing to `.claude/` (plans, skills).
-- Reading files outside the current working directory (e.g., `~/.claude/`, skill files) does not require approval.
+- During feature implementation, work autonomously — don't ask for approval on file edits, writes, or tool calls. This includes writing to the tool's own config dir (`.claude/`, `.codex/`, `.agents/`: plans, skills).
+- Reading files outside the current working directory (e.g., `~/.claude/`, `~/.codex/`, skill files) does not require approval.
 
 ## Tool preferences
 
