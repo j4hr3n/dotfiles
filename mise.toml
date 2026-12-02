@@ -41,7 +41,6 @@ pnpm = "latest"
 "brew:gnu-sed" = "latest"
 "brew:jq" = "latest"
 "brew:mas" = "latest"
-"brew:rtk" = "latest"
 "brew:yq" = "latest"
 "brew:lolcat" = "latest"
 

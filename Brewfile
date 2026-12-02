@@ -14,7 +14,6 @@ brew "gnu-sed"
 brew "homebrew/brew-vulns/brew-vulns"
 brew "jq"
 brew "mas"
-brew "rtk"
 brew "yq"
 brew "lolcat"
 

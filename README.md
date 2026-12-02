@@ -52,7 +52,7 @@ For an already-cloned checkout, run `mise bootstrap` from the repository root.
 - **Terminal**: Ghostty configuration
 - **Development Tools**: Git, GitHub CLI, Node.js, pnpm, Bun, Go, uv, Docker (via colima), Google Cloud CLI
 - **Security Tools**: gitleaks, trufflehog, grype, trivy, agent-browser
-- **AI Tools**: Claude Code (with synced config, skills, and hooks), opencode, Codex, rtk
+- **AI Tools**: Claude Code (with synced config, skills, and hooks), opencode, Codex
 - **Applications**: Arc, Cursor, VS Code, Figma, Notion, Raycast, Slack, Spotify, 1Password, and more
 - **Utilities**: fzf, jq, yq, fx, and other productivity tools
 

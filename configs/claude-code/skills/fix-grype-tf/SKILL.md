@@ -50,7 +50,6 @@ The repo name is the suffix after `Scan: `.
 For each failed `Scan:` job, classify it before parsing. Look at which step failed and grep the failed-step log for telltales:
 
 ```bash
-# NB: if a CLI proxy mangles `--job`/`--log-failed`, run the raw command (e.g. `rtk proxy gh ...`).
 gh run view --log-failed --job <job_id> --repo Techfolk-AS/.github 2>&1 \
   | grep -iE "Vulnerabilities found|Grype tooling failure|NOT a vulnerability finding|GHSA-|CVE-|error installing grype|failed to install|HTTP status=[45][0-9][0-9]|could not resolve|rate limit|checkout|fatal:" \
   | sort -u
